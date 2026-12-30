@@ -1,0 +1,498 @@
+[
+  {
+    "id": "s-01",
+    "name": "Andaman and Nicobar Islands public tenders",
+    "url": "https://eprocure.andamannicobar.gov.in/nicgep/app",
+    "region": "Andaman and Nicobar Islands",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-02",
+    "name": "Arunachal Pradesh public tenders",
+    "url": "https://arunachaltenders.gov.in/nicgep/app",
+    "region": "Arunachal Pradesh",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-03",
+    "name": "Assam public tenders",
+    "url": "https://assamtenders.gov.in/nicgep/app",
+    "region": "Assam",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-04",
+    "name": "Chandigarh public tenders",
+    "url": "https://etenders.chd.nic.in/nicgep/app",
+    "region": "Chandigarh",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-05",
+    "name": "Dadra and Nagar Haveli and Daman and Diu public tenders",
+    "url": "https://dnhtenders.gov.in/nicgep/app",
+    "region": "Dadra and Nagar Haveli and Daman and Diu",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-06",
+    "name": "Delhi public tenders",
+    "url": "https://govtprocurement.delhi.gov.in/nicgep/app",
+    "region": "Delhi",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-07",
+    "name": "Goa public tenders",
+    "url": "https://eprocure.goa.gov.in/nicgep/app",
+    "region": "Goa",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-08",
+    "name": "Haryana public tenders",
+    "url": "https://etenders.hry.nic.in/nicgep/app",
+    "region": "Haryana",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-09",
+    "name": "Himachal Pradesh public tenders",
+    "url": "https://hptenders.gov.in/nicgep/app",
+    "region": "Himachal Pradesh",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-10",
+    "name": "Jammu and Kashmir public tenders",
+    "url": "https://jktenders.gov.in/nicgep/app",
+    "region": "Jammu and Kashmir",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-11",
+    "name": "Jharkhand public tenders",
+    "url": "https://jharkhandtenders.gov.in/nicgep/app",
+    "region": "Jharkhand",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-12",
+    "name": "Kerala public tenders",
+    "url": "https://etenders.kerala.gov.in/nicgep/app",
+    "region": "Kerala",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-13",
+    "name": "Lakshadweep public tenders",
+    "url": "https://tendersutl.gov.in/nicgep/app",
+    "region": "Lakshadweep",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-14",
+    "name": "Maharashtra public tenders",
+    "url": "https://mahatenders.gov.in/nicgep/app",
+    "region": "Maharashtra",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-15",
+    "name": "Madhya Pradesh public tenders",
+    "url": "https://mptenders.gov.in/nicgep/app",
+    "region": "Madhya Pradesh",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-16",
+    "name": "Manipur public tenders",
+    "url": "https://manipurtenders.gov.in/nicgep/app",
+    "region": "Manipur",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-17",
+    "name": "Meghalaya public tenders",
+    "url": "https://meghalayatenders.gov.in/nicgep/app",
+    "region": "Meghalaya",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-18",
+    "name": "Mizoram public tenders",
+    "url": "https://mizoramtenders.gov.in/nicgep/app",
+    "region": "Mizoram",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-19",
+    "name": "Nagaland public tenders",
+    "url": "https://nagalandtenders.gov.in/nicgep/app",
+    "region": "Nagaland",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-20",
+    "name": "Odisha public tenders",
+    "url": "https://tendersodisha.gov.in/nicgep/app",
+    "region": "Odisha",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-21",
+    "name": "Puducherry public tenders",
+    "url": "https://pudutenders.gov.in/nicgep/app",
+    "region": "Puducherry",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-22",
+    "name": "Punjab public tenders",
+    "url": "https://eproc.punjab.gov.in/nicgep/app",
+    "region": "Punjab",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-23",
+    "name": "Rajasthan public tenders",
+    "url": "https://eproc.rajasthan.gov.in/nicgep/app",
+    "region": "Rajasthan",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-24",
+    "name": "Sikkim public tenders",
+    "url": "https://sikkimtender.gov.in/nicgep/app",
+    "region": "Sikkim",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-25",
+    "name": "Tamil Nadu public tenders",
+    "url": "https://tntenders.gov.in/nicgep/app",
+    "region": "Tamil Nadu",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-26",
+    "name": "Tripura public tenders",
+    "url": "https://tripuratenders.gov.in/nicgep/app",
+    "region": "Tripura",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-27",
+    "name": "Ladakh public tenders",
+    "url": "https://tenders.ladakh.gov.in/nicgep/app",
+    "region": "Ladakh",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-28",
+    "name": "Uttarakhand public tenders",
+    "url": "https://uktenders.gov.in/nicgep/app",
+    "region": "Uttarakhand",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-29",
+    "name": "Uttar Pradesh public tenders",
+    "url": "https://etender.up.nic.in/nicgep/app",
+    "region": "Uttar Pradesh",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-30",
+    "name": "West Bengal public tenders",
+    "url": "https://wbtenders.gov.in/nicgep/app",
+    "region": "West Bengal",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-31",
+    "name": "Andhra Pradesh public tenders",
+    "url": "https://apeprocurement.gov.in/",
+    "region": "Andhra Pradesh",
+    "kind": "Procurement / EOI",
+    "reference": "https://apeprocurement.gov.in/"
+  },
+  {
+    "id": "s-32",
+    "name": "Telangana public tenders",
+    "url": "https://tender.telangana.gov.in/",
+    "region": "Telangana",
+    "kind": "Procurement / EOI",
+    "reference": "https://tender.telangana.gov.in/"
+  },
+  {
+    "id": "s-33",
+    "name": "Bihar public tenders",
+    "url": "https://www.eproc.bihar.gov.in/",
+    "region": "Bihar",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/mmp/sites/default/files/eproc/States_eProc_relatedlinks.pdf"
+  },
+  {
+    "id": "s-34",
+    "name": "Chhattisgarh public tenders",
+    "url": "https://cgeprocurement.gov.in/",
+    "region": "Chhattisgarh",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/mmp/sites/default/files/eproc/States_eProc_relatedlinks.pdf"
+  },
+  {
+    "id": "s-35",
+    "name": "Gujarat public tenders",
+    "url": "https://www.nprocure.com/",
+    "region": "Gujarat",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/mmp/sites/default/files/eproc/States_eProc_relatedlinks.pdf"
+  },
+  {
+    "id": "s-36",
+    "name": "Karnataka public tenders",
+    "url": "https://eproc.karnataka.gov.in/",
+    "region": "Karnataka",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/mmp/sites/default/files/eproc/States_eProc_relatedlinks.pdf"
+  },
+  {
+    "id": "s-37",
+    "name": "Daman and Diu public tenders",
+    "url": "https://ddtenders.gov.in/nicgep/app",
+    "region": "Dadra and Nagar Haveli and Daman and Diu",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app?page=FrontEndParticipatingSites&service=page"
+  },
+  {
+    "id": "s-38",
+    "name": "Central Public Procurement Portal",
+    "url": "https://eprocure.gov.in/epublish/app",
+    "region": "National / multi-state",
+    "kind": "Procurement / EOI",
+    "reference": "https://eprocure.gov.in/epublish/app"
+  },
+  {
+    "id": "s-39",
+    "name": "Ministry of Tribal Affairs NGO grants",
+    "url": "https://ngo.tribal.gov.in/",
+    "region": "National / multi-state",
+    "kind": "Grant / partnership source",
+    "reference": "https://ngo.tribal.gov.in/"
+  },
+  {
+    "id": "s-40",
+    "name": "Social Justice e-Anudaan",
+    "url": "https://eanudaan.dosje.gov.in/",
+    "region": "National / multi-state",
+    "kind": "Grant / partnership source",
+    "reference": "https://eanudaan.dosje.gov.in/"
+  },
+  {
+    "id": "s-41",
+    "name": "Disability Empowerment grant portal",
+    "url": "https://www.grants.depwd.gov.in/ngo-login",
+    "region": "National / multi-state",
+    "kind": "Grant / partnership source",
+    "reference": "https://www.grants.depwd.gov.in/ngo-login"
+  },
+  {
+    "id": "s-42",
+    "name": "NSDC funding and partnership",
+    "url": "https://www.nsdcindia.org/funding",
+    "region": "National / multi-state",
+    "kind": "Grant / partnership source",
+    "reference": "https://www.nsdcindia.org/funding"
+  },
+  {
+    "id": "s-43",
+    "name": "NSDC active tender notices",
+    "url": "https://www.nsdcindia.org/active-tender",
+    "region": "National / multi-state",
+    "kind": "Procurement / EOI",
+    "reference": "https://www.nsdcindia.org/active-tender"
+  },
+  {
+    "id": "s-44",
+    "name": "NSDC public tender dashboard",
+    "url": "https://nsdc.eproc.in/ProductNSDC/publicDashReplica?viewFlag=NewTenders",
+    "region": "National / multi-state",
+    "kind": "Procurement / EOI",
+    "reference": "https://nsdc.eproc.in/ProductNSDC/publicDashReplica?viewFlag=NewTenders"
+  },
+  {
+    "id": "s-45",
+    "name": "ICMR research calls",
+    "url": "https://www.icmr.gov.in/call-for-proposals",
+    "region": "National / multi-state",
+    "kind": "Grant / partnership source",
+    "reference": "https://www.icmr.gov.in/call-for-proposals"
+  },
+  {
+    "id": "s-46",
+    "name": "SBI Foundation proposals",
+    "url": "https://sbifoundation.in/Request-for-Proposals",
+    "region": "National / multi-state",
+    "kind": "Grant / partnership source",
+    "reference": "https://sbifoundation.in/Request-for-Proposals"
+  },
+  {
+    "id": "s-47",
+    "name": "National CSR eXchange",
+    "url": "https://csrxchange.gov.in/",
+    "region": "National / multi-state",
+    "kind": "Grant / partnership source",
+    "reference": "https://csrxchange.gov.in/"
+  },
+  {
+    "id": "s-48",
+    "name": "Wipro Foundation – community healthcare",
+    "url": "https://www.wiprofoundation.org/healthcare_programs/community-healthcare-program/",
+    "region": "National / multi-state",
+    "kind": "Grant / partnership source",
+    "reference": "https://www.wiprofoundation.org/healthcare_programs/community-healthcare-program/"
+  },
+  {
+    "id": "s-49",
+    "name": "HCLFoundation – HCLTech Grant",
+    "url": "https://www.hclfoundation.org/",
+    "region": "National / multi-state",
+    "kind": "Grant / partnership source",
+    "reference": "https://www.hclfoundation.org/"
+  },
+  {
+    "id": "s-50",
+    "name": "Rotary International – grant partnerships",
+    "url": "https://www.rotary.org/get-involved/our-programs/grants",
+    "region": "National / multi-state",
+    "kind": "Grant / partnership source",
+    "reference": "https://www.rotary.org/get-involved/our-programs/grants"
+  },
+  {
+    "id": "s-51",
+    "name": "Jammu and Kashmir eProcurement",
+    "url": "https://jktenders.gov.in/",
+    "region": "National / multi-state",
+    "kind": "Grant / partnership source",
+    "reference": "https://jktenders.gov.in/"
+  },
+  {
+    "id": "s-52",
+    "name": "Central Public Procurement Portal",
+    "url": "https://eprocure.gov.in/",
+    "region": "National / multi-state",
+    "kind": "Grant / partnership source",
+    "reference": "https://eprocure.gov.in/"
+  },
+  {
+    "id": "s-53",
+    "name": "Ministry of Social Justice e-Anudaan",
+    "url": "https://grants-msje.gov.in/",
+    "region": "National / multi-state",
+    "kind": "Grant / partnership source",
+    "reference": "https://grants-msje.gov.in/"
+  },
+  {
+    "id": "s-54",
+    "name": "NGO Darpan",
+    "url": "https://ngodarpan.gov.in/",
+    "region": "National / multi-state",
+    "kind": "Grant / partnership source",
+    "reference": "https://ngodarpan.gov.in/"
+  },
+  {
+    "id": "s-55",
+    "name": "Skill Development Ministry",
+    "url": "https://www.msde.gov.in/",
+    "region": "National / multi-state",
+    "kind": "Grant / partnership source",
+    "reference": "https://www.msde.gov.in/"
+  },
+  {
+    "id": "s-56",
+    "name": "Azim Premji Foundation",
+    "url": "https://azimpremjifoundation.org/what-we-do/health/health-grants/",
+    "region": "National / multi-state",
+    "kind": "Grant / partnership source",
+    "reference": "https://azimpremjifoundation.org/what-we-do/health/health-grants/"
+  },
+  {
+    "id": "s-57",
+    "name": "Sitaram Jindal Foundation",
+    "url": "https://www.sitaramjindalfoundation.org/donationstoNGOs.php",
+    "region": "National / multi-state",
+    "kind": "Grant / partnership source",
+    "reference": "https://www.sitaramjindalfoundation.org/donationstoNGOs.php"
+  },
+  {
+    "id": "s-58",
+    "name": "Shiv Lal Foundation",
+    "url": "https://www.shivlalfoundation.org/grants/",
+    "region": "National / multi-state",
+    "kind": "Grant / partnership source",
+    "reference": "https://www.shivlalfoundation.org/grants/"
+  },
+  {
+    "id": "s-59",
+    "name": "Paul Hamlyn Foundation",
+    "url": "https://www.phf.org.uk/funding/india-fund",
+    "region": "National / multi-state",
+    "kind": "Grant / partnership source",
+    "reference": "https://www.phf.org.uk/funding/india-fund"
+  },
+  {
+    "id": "s-60",
+    "name": "Wadhwani Charitable Foundation",
+    "url": "https://wadhwanifoundation.org/initiatives/grants/",
+    "region": "National / multi-state",
+    "kind": "Grant / partnership source",
+    "reference": "https://wadhwanifoundation.org/initiatives/grants/"
+  },
+  {
+    "id": "s-61",
+    "name": "Tata Trusts",
+    "url": "https://www.tatatrusts.org/join-us/opportunities-for-grantees",
+    "region": "National / multi-state",
+    "kind": "Grant / partnership source",
+    "reference": "https://www.tatatrusts.org/join-us/opportunities-for-grantees"
+  },
+  {
+    "id": "s-62",
+    "name": "TIFA Bharat",
+    "url": "https://tifabharat.org/about/faqs",
+    "region": "National / multi-state",
+    "kind": "Grant / partnership source",
+    "reference": "https://tifabharat.org/about/faqs"
+  }
+]

@@ -113,3 +113,9 @@ input[type=search],select { width:100%; min-height:42px; padding:8px 10px; color
 .methodology details { font-size:.85rem; color:var(--muted); }
 .methodology summary { color:var(--green); cursor:pointer; font-weight:650; }
 @media(max-width:680px){.topbar nav{order:3;width:100%;}.topbar nav button{flex:1;padding:8px 4px;font-size:.78rem}.stats{grid-template-columns:repeat(2,1fr)}.field-grid{grid-template-columns:1fr}.deadline-row{align-items:start;flex-direction:column}.intro{padding:23px 0 20px}.panel{padding:16px}}
+
+/* Daily feed */
+@media(min-width:681px){.stats{grid-template-columns:repeat(5,minmax(0,1fr));}}
+#daily-coverage{font-size:.85rem;color:var(--muted);columns:2;gap:24px;}
+#daily-coverage li{break-inside:avoid;margin:4px 0;}
+@media(max-width:680px){#daily-coverage{columns:1;}}
