@@ -1,0 +1,246 @@
+[
+  {
+    "id": "apf-hospital",
+    "title": "Charitable hospital infrastructure and medical equipment",
+    "funder": "Azim Premji Foundation",
+    "kind": "Grant",
+    "sectors": [
+      "Healthcare",
+      "Hospital equipment"
+    ],
+    "regions": [
+      "India-wide"
+    ],
+    "mode": "application",
+    "summary": "Capital expenditure support can include renovations and equipment for public-spirited hospitals serving vulnerable populations.",
+    "eligibility": "Nonprofit applicants should demonstrate charitable or subsidised care and alignment with the foundation's underserved-community health priorities. No equipment list, individual cap or fixed deadline is published on the cited pages.",
+    "sourceUrl": "https://azimpremjifoundation.org/what-we-do/health/health-grants/",
+    "applicationUrl": "https://azimpremjifoundation.org/apply-for-a-grant/",
+    "checkedOn": "2026-12-30",
+    "requirements": [],
+    "orgTypes": [],
+    "deadline": null,
+    "opens": null,
+    "amount": null,
+    "contactUrl": null,
+    "geographyNote": "Priority is underserved communities; exact site eligibility requires foundation review."
+  },
+  {
+    "id": "sjf-donation",
+    "title": "Donations for charitable institutions",
+    "funder": "Sitaram Jindal Foundation",
+    "kind": "Grant",
+    "sectors": [
+      "Healthcare",
+      "Hospital equipment",
+      "Education",
+      "Social welfare"
+    ],
+    "regions": [
+      "India-wide"
+    ],
+    "mode": "application",
+    "summary": "The institution donation route includes recurring assistance and one-time support for infrastructure or medical equipment.",
+    "eligibility": "Recognised charitable institutions need an applicable income-tax exemption certificate. The foundation mentions 80G and other specified exemptions; check which applies. No individual award cap is stated.",
+    "sourceUrl": "https://www.sitaramjindalfoundation.org/donationstoNGOs.php",
+    "applicationUrl": "https://donationlive.sitaramjindalfoundation.org/",
+    "checkedOn": "2026-12-30",
+    "requirements": [],
+    "orgTypes": [],
+    "deadline": null,
+    "opens": null,
+    "amount": null,
+    "contactUrl": "https://www.sitaramjindalfoundation.org/contact.php",
+    "geographyNote": null
+  },
+  {
+    "id": "icmr-anveshan-2027",
+    "title": "ICMR Small Extramural Research Grants 2027",
+    "funder": "Indian Council of Medical Research",
+    "kind": "Government grant",
+    "sectors": [
+      "Healthcare",
+      "Research"
+    ],
+    "regions": [
+      "India-wide"
+    ],
+    "mode": "dated",
+    "summary": "Investigator-led health research proposals, not general hospital equipment donations. The published research budget is ₹10 lakh to under ₹2 crore.",
+    "eligibility": "An eligible principal investigator employed in a recognised institution or NGO; recognition documentation including DSIR where applicable. Temporary faculty have additional conditions, and an institutional co-PI is required. Research capability, not NGO registration alone, determines eligibility.",
+    "sourceUrl": "https://www.icmr.gov.in/icmrobject/uploads/Call/1793963029_1_smallanveshangrants2027.pdf",
+    "applicationUrl": "https://epms.icmr.org.in",
+    "checkedOn": "2026-12-30",
+    "requirements": [],
+    "orgTypes": [],
+    "deadline": "2027-01-20T17:00:00+05:30",
+    "opens": "2026-11-20T00:00:00+05:30",
+    "amount": "₹10 lakh to less than ₹2 crore",
+    "contactUrl": null,
+    "geographyNote": null
+  },
+  {
+    "id": "shiv-lal",
+    "title": "Small discretionary grants",
+    "funder": "Shiv Lal Foundation",
+    "kind": "Grant",
+    "sectors": [
+      "Social welfare"
+    ],
+    "regions": [
+      "India-wide"
+    ],
+    "mode": "rolling",
+    "summary": "Smaller discretionary awards are reviewed throughout the year; larger awards follow the foundation's separate application process.",
+    "eligibility": "Indian registered nonprofit organisations only; projects must match the foundation’s own focus and exclusions. The general grant range is not a promised award.",
+    "sourceUrl": "https://www.shivlalfoundation.org/grants/",
+    "applicationUrl": "https://www.shivlalfoundation.org/grants/",
+    "checkedOn": "2026-12-30",
+    "requirements": [],
+    "orgTypes": [
+      "Section 8 company",
+      "Society",
+      "Trust"
+    ],
+    "deadline": null,
+    "opens": null,
+    "amount": "₹10,000–₹2 lakh (general published range)",
+    "contactUrl": null,
+    "geographyNote": null
+  },
+  {
+    "id": "phf-micro",
+    "title": "India Fund – micro-level grants",
+    "funder": "Paul Hamlyn Foundation",
+    "kind": "Grant",
+    "sectors": [
+      "Social welfare",
+      "Education",
+      "Livelihoods"
+    ],
+    "regions": [
+      "Madhya Pradesh",
+      "Chhattisgarh",
+      "Telangana",
+      "Odisha",
+      "Jharkhand",
+      "Bihar",
+      "West Bengal",
+      "Assam",
+      "Meghalaya",
+      "Tripura",
+      "Mizoram",
+      "Manipur",
+      "Nagaland",
+      "Arunachal Pradesh",
+      "Maharashtra",
+      "Gujarat",
+      "Uttar Pradesh",
+      "Rajasthan"
+    ],
+    "mode": "rolling",
+    "summary": "Year-round applications for locally rooted direct implementation in priority geographies.",
+    "eligibility": "Indian organisations must hold FCRA registration; prior permission is not accepted by this fund. Specific priority areas apply, particularly in the four partially eligible states. Religious or political institutions are excluded.",
+    "sourceUrl": "https://www.phf.org.uk/funding/india-fund",
+    "applicationUrl": "https://www.phf.org.uk/funding/india-fund",
+    "checkedOn": "2026-12-30",
+    "requirements": [
+      "FCRA"
+    ],
+    "orgTypes": [],
+    "deadline": null,
+    "opens": null,
+    "amount": null,
+    "contactUrl": null,
+    "geographyNote": "Maharashtra, Gujarat, Uttar Pradesh and Rajasthan: only listed subregions qualify; verify district on official page. Jammu and Kashmir is not listed for micro grants."
+  },
+  {
+    "id": "wadhwani",
+    "title": "Outcome-linked employment and livelihood grants",
+    "funder": "Wadhwani Charitable Foundation",
+    "kind": "Grant",
+    "sectors": [
+      "Skill development",
+      "Livelihoods"
+    ],
+    "regions": [
+      "India-wide"
+    ],
+    "mode": "rolling",
+    "summary": "Year-round assessment of grants linked to documented job placements, job creation or increased household income.",
+    "eligibility": "Established delivery and credible outcome data must support an expansion plan. Training without verified outcomes is not in scope; award size is individually determined.",
+    "sourceUrl": "https://wadhwanifoundation.org/initiatives/grants/",
+    "applicationUrl": "https://wadhwanifoundation.org/initiatives/grants/",
+    "checkedOn": "2026-12-30",
+    "requirements": [],
+    "orgTypes": [],
+    "deadline": null,
+    "opens": null,
+    "amount": null,
+    "contactUrl": null,
+    "geographyNote": null
+  },
+  {
+    "id": "tata-institution",
+    "title": "Institutional partnership and grant route",
+    "funder": "Tata Trusts",
+    "kind": "Grant",
+    "sectors": [
+      "Healthcare",
+      "Education",
+      "Social welfare",
+      "Livelihoods"
+    ],
+    "regions": [
+      "India-wide"
+    ],
+    "mode": "application",
+    "summary": "Registration route for institutions proposing partnerships and grants aligned to Tata Trusts priorities.",
+    "eligibility": "Registered society, trust, Section 8 company or statutory institution; valid PAN and charitable-purpose tax registration (12AA or applicable provision). Registration is a starting point, not a grant offer.",
+    "sourceUrl": "https://www.tatatrusts.org/join-us/opportunities-for-grantees",
+    "applicationUrl": "https://www.tatatrusts.org/join-us/opportunities-for-grantees",
+    "checkedOn": "2026-12-30",
+    "requirements": [
+      "12A/12AB"
+    ],
+    "orgTypes": [
+      "Section 8 company",
+      "Society",
+      "Trust",
+      "Statutory institution"
+    ],
+    "deadline": null,
+    "opens": null,
+    "amount": null,
+    "contactUrl": null,
+    "geographyNote": null
+  },
+  {
+    "id": "tifa-ideas",
+    "title": "Open Request for Ideas – TB programme",
+    "funder": "TIFA Bharat",
+    "kind": "EOI / research ideas",
+    "sectors": [
+      "Healthcare",
+      "Research"
+    ],
+    "regions": [
+      "India-wide"
+    ],
+    "mode": "rolling",
+    "summary": "Rolling intake of ideas for tuberculosis interventions. Review may lead to co-design, but submitting an idea is not a funding award.",
+    "eligibility": "Indian legal registration and, for nonprofit funding, active FCRA status. Proposals should show evidence, affordability and scalability; verify the specific requirements on the portal.",
+    "sourceUrl": "https://tifabharat.org/about/faqs",
+    "applicationUrl": "https://tifabharat.org/about/faqs",
+    "checkedOn": "2026-12-30",
+    "requirements": [
+      "FCRA"
+    ],
+    "orgTypes": [],
+    "deadline": null,
+    "opens": null,
+    "amount": null,
+    "contactUrl": null,
+    "geographyNote": null
+  }
+]

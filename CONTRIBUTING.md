@@ -1,32 +1,31 @@
 # Contributing to Open NGO Grants India
 
-We welcome contributors who want to make trustworthy funding information easier to discover.
+Help build a useful, trustworthy public directory for nonprofit funding.
 
-## Code and illustrative examples
+## Proposing reviewed records
 
-1. Fork the repository and create a feature branch.
-2. Follow the existing lightweight, dependency-free approach unless a new dependency is justified.
-3. Keep all examples clearly illustrative: use original descriptions, stable unique IDs and null values for unavailable fields.
-4. Run `node --test tests/model.test.mjs` and manually check the desktop and mobile experience using the local HTTP server.
-5. Open a pull request describing the change, tests and any limitations.
+Open an issue or pull request containing the exact programme and funder, original official notice URL, application instructions, date you reviewed the source, geographical restrictions, organisation eligibility, dates with time zone, amount/currency and relevant limitations. Use a short original summary, not the full grant notice.
 
-## Propose a real grant
+Select the correct mode:
+- **dated**: primary evidence contains opening and closing dates; use ISO 8601 timestamps including time zone.
+- **rolling**: primary source explicitly says applications/ideas are accepted on a rolling or year-round basis. Never infer rolling status from a missing deadline.
+- **application**: official application instructions exist but the source does not confirm an open window. No guessed deadline.
+- **directory**: official donor, government or procurement research page only. No claim of application availability; no direct application URL or deadline.
 
-The initial app deliberately displays examples only. Please open a GitHub issue for a proposed real listing rather than changing a sample into an apparently live opportunity. Include:
+Use `null` for unknown amounts or fields. Geographical tags may be broad research tags: add the actual restrictions in `geographyNote`. Add structured document tags only when the source explicitly requires them, and explain alternatives or exceptions in the eligibility text. Review whether a date has been changed by a corrigendum. Never treat past funding or aggregate expenditure as an available award.
 
-- Exact programme and funding organisation name.
-- Direct official call/notice URL and, if available, official application URL.
-- Publication date, deadline and time zone, or explicit official evidence that submission is rolling.
-- Geography, cause, organisation eligibility and funding limits/units.
-- Date on which you checked the source and a succinct original summary.
-- Any application fee, uncertainty, restrictions or missing information.
+Do not use private data (applicant documents, passwords, PAN details, personal contacts, patient data). Do not publish screenshots or restricted documents. Do not pay fees or submit applications on behalf of visitors.
 
-Never guess amounts, deadlines, contact details, or whether a grant is open. A general portal homepage is not evidence of an active opportunity. Do not submit applicant documents, passwords, personal beneficiary data or non-public information. Avoid copying entire grant notices; link to them and summarize in your own words.
+## Source monitoring
 
-A future verified-listing release should extend the schema, distinguish actual calls from examples, display verification timestamps, require source-specific evidence and handle expired notices before publishing live data.
+Add only first-party public source URLs. Scripts must respect site terms, robots restrictions and rate limits. Review automatically generated candidate reports manually and do not mark a candidate as source-reviewed without checking the official notice. If there is a login, CAPTCHA, or no readable evidence, leave it as a directory lead for manual review.
 
-## Report issues
+## Code
 
-Open a GitHub issue with reproduction steps, expected behavior, actual behavior and relevant non-sensitive screenshots or public sources. Be constructive and respectful. For security issues or accidentally exposed data, use GitHub's private vulnerability reporting if enabled; otherwise contact the maintainer privately without publishing sensitive details.
+1. Create a feature branch or fork.
+2. Keep changes dependency-light and accessible.
+3. Run `node --test tests/*.test.mjs` and `python3 -m unittest discover -s tests -p 'test_*.py'`.
+4. Start a local HTTP server; test the desktop and mobile views, empty states, filters, profile screening, calendar export and saved-record persistence.
+5. Open a pull request with your evidence, changes, tests and limitations.
 
-By submitting a contribution, you agree to license your original contribution under the repository's MIT licence.
+The original sample dataset remains separate. Report bugs with non-sensitive reproduction details; report security problems privately if possible. By contributing original material, you agree to license it under this project's MIT licence.

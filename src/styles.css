@@ -65,3 +65,51 @@ input[type=search],select { width:100%; min-height:42px; padding:8px 10px; color
 .footer { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; padding:26px 0; color:var(--muted); font-size:.8rem; }
 @media(max-width:900px) { .cards { grid-template-columns:1fr; } .source-grid { grid-template-columns:repeat(2,1fr); } }
 @media(max-width:680px) { .wrap { width:calc(100% - 32px); } .intro,.workspace { grid-template-columns:1fr; gap:16px; } .intro { padding:30px 0 22px; } .results-head { align-items:flex-start; flex-wrap:wrap; } .sort { width:100%; } .sort select { flex:1; } .source-grid { grid-template-columns:1fr; } .filters { padding:16px; } .topbar-inner { min-height:62px; } }
+
+/* v0.2 dashboard and funding directory */
+.topbar-inner { flex-wrap:wrap; padding: 12px 0; }
+.topbar nav { display:flex; gap:6px; flex-wrap:wrap; }
+.topbar nav button { border:0; background:transparent; color:var(--muted); border-radius:7px; padding:8px 12px; font-weight:650; font-size:.85rem; }
+.topbar nav button[aria-current=page] { color:var(--green); background:var(--soft); }
+.intro { padding:36px 0 26px; gap:24px; }
+.eyebrow { font-size:.72rem; font-weight:750; color:var(--green); letter-spacing:.08em; margin-bottom:10px!important; }
+.quick { background:#103c31; color:#fff; padding:20px 23px; border-radius:15px; }
+.quick h2 { margin-bottom:10px; }
+.quick button { width:100%; text-align:left; display:flex; justify-content:space-between; gap:10px; background:transparent; color:white; border:none; border-top:1px solid #397361; padding:9px 0; font-size:.85rem; font-weight:550; }
+.quick button:focus-visible { outline-color:#b6e0c8; }
+.stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin-bottom:16px; }
+.stats>div { background:white; padding:16px 18px; border:1px solid var(--line); border-radius:12px; display:flex; flex-direction:column; }
+.stats span { font-size:.8rem; color:var(--muted); } .stats strong { font-size:1.9rem; line-height:1.2; color:var(--green); }
+#data-notice { margin:0 0 24px; font-size:.85rem; }
+#data-notice strong { display:inline; }
+.primary,.outline { border-radius:8px; font-weight:650; font-size:.85rem; padding:8px 12px; cursor:pointer; }
+.primary { color:#fff; background:var(--green); border:1px solid var(--green); }
+.outline { background:#fff; color:var(--green); border:1px solid #aac7b8; }
+.wide { width:100%; margin-top:14px; }
+.badge.good { color:#175b3b; background:#e2f4e8; }
+.badge.neutral { color:#355a68; background:#e9f2f5; }
+.badge.caution { color:var(--amber); background:#fff4df; }
+.card .funder { font-size:.75rem; color:var(--green); font-weight:750; margin:0 0 -7px; }
+.facts { display:grid; gap:10px; grid-template-columns:1fr 1fr; border-top:1px solid var(--line); padding-top:12px; margin:0; }
+.facts>div { min-width:0; }
+.facts dt { color:var(--muted); font-size:.72rem; }
+.facts dd { margin:0; font-weight:650; font-size:.81rem; overflow-wrap:anywhere; }
+.card .deadline { color:var(--amber); font-weight:650; font-size:.82rem; }
+.eligibility { font-size:.84rem; color:var(--ink); border:1px solid var(--line); padding:10px; border-radius:8px; }
+.eligibility summary { font-weight:650; cursor:pointer; }
+.eligibility p,.eligibility ul { margin:8px 0 0; font-size:.8rem; }
+.eligibility .fit { color:var(--green); display:block; margin-top:10px; }
+.card-actions { margin-top:auto; display:flex; flex-wrap:wrap; align-items:center; gap:8px 14px; }
+.panel { border:1px solid var(--line); background:white; border-radius:15px; padding:23px; }
+.panel>p { color:var(--muted); font-size:.9rem; }
+.dashboard { display:grid; gap:18px; }
+.field-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px 20px; }
+.profile h3 { margin:24px 0 0; font-size:1rem; }
+.action-row { margin-top:20px; display:flex; flex-wrap:wrap; align-items:center; gap:12px; }
+#profile-message { font-size:.85rem; color:var(--green); }
+.deadline-row { display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--line); padding:14px 0; gap:10px; }
+.deadline-row p { margin:4px 0 0; font-size:.85rem; color:var(--muted); }
+.methodology { margin-top:28px; }
+.methodology details { font-size:.85rem; color:var(--muted); }
+.methodology summary { color:var(--green); cursor:pointer; font-weight:650; }
+@media(max-width:680px){.topbar nav{order:3;width:100%;}.topbar nav button{flex:1;padding:8px 4px;font-size:.78rem}.stats{grid-template-columns:repeat(2,1fr)}.field-grid{grid-template-columns:1fr}.deadline-row{align-items:start;flex-direction:column}.intro{padding:23px 0 20px}.panel{padding:16px}}
