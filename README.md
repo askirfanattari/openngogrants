@@ -1,15 +1,22 @@
 # openngogrants
 An open-source platform helping nonprofits discover government grants, CSR funding and philanthropic opportunities across India.
 
-## Open NGO Grants India — initial release
+## Open NGO Grants India v0.2
 
-A lightweight, mobile-friendly directory for nonprofits to explore funding themes, filter by cause, funding type, state/UT and example organisation type, and save records in their own browser. No accounts, API keys, external scripts or backend are required.
+A dependency-free, responsive funding research directory. The starter dataset now contains **8 source-reviewed funding pathways and 11 research sources**, reviewed on **30 December 2026**. The original 8 illustrative examples remain available separately. This project is independent of funders and government portals, and does not represent funding approval.
 
-**Important:** The eight included records are synthetic, illustrative project concepts, not real funding announcements. None is confirmed to be open. Amounts, deadlines and application links are deliberately absent; eligibility tags are not legal or funder eligibility determinations. General official portal links are research starting points, not applications for these examples. The philanthropic example has no identified funder. This project is independent of the government and listed portals.
+### Features
+
+- Search by keywords, theme, funding/source type, state/UT and application status.
+- Hospital equipment and healthcare shortcuts, plus Jammu and Kashmir and government tender/EOI source views.
+- Distinguish dated calls, explicitly rolling intake, application routes without a confirmed deadline, and source-only leads. Expired calls are identified based on the published time; records over 30 days old are tagged for rechecking.
+- Save records, create a local NGO profile and review possible matches or mismatches from location, cause, organisation type and selected registrations. This is a screening aid, not an exhaustive eligibility check.
+- Track saved dated deadlines and download a calendar event with a one-day alert. Import the event into a compatible calendar app to receive a reminder; no background email or push service is included.
+- Public-source candidate discovery script and scheduled GitHub Actions workflow. All discovered links remain unreviewed until a maintainer checks the primary source.
 
 ## Run locally
 
-Requirements: Python 3 (for the local development server) and a modern browser.
+Requires Python 3 and a modern browser.
 
 ```sh
 git clone https://github.com/askirfanattari/openngogrants.git
@@ -17,50 +24,43 @@ cd openngogrants
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-On Windows, use `py -3 -m http.server 8000 --bind 127.0.0.1` if needed.
-Open <http://127.0.0.1:8000/>. Stop the server with Ctrl+C. Use HTTP rather than opening the HTML file directly, because the app loads JSON and JavaScript modules.
+On Windows, use `py -3 -m http.server 8000 --bind 127.0.0.1` if necessary. Open <http://127.0.0.1:8000/>. Stop with Ctrl+C. Do not open the HTML file directly: JavaScript modules and JSON use HTTP.
 
-The source can also be hosted on a static hosting service (including GitHub Pages) by serving the project root. No website deployment is included in this release.
+For GitHub Pages, serve the root of the main branch after review and merge. Check the Pages build/deployment status; the application does not require a backend.
 
-## Usage
+## Data and evidence
 
-- Search keywords such as hospital, counselling, skills or relief. All search terms must match.
-- Combine filters; selecting a specific state/UT includes nationwide examples.
-- Save records and select “Show saved records only” to view a local shortlist. Saved IDs stay in browser storage when available; they are not synced or transmitted.
-- Use official reference links to research the current programme; do not treat an example as a funding offer.
+- `data/opportunities.json`: reviewed funding pathways and application information. Each entry has a source URL, checked date, eligibility notes, status mode, amount (or null), exact deadline and start where published, and instructions.
+- `data/sources.json`: donor, CSR, government and procurement research sources. These are not confirmed grant offers.
+- `data/grants.json`: unchanged illustrative v0.1 examples. Never mix these into source-reviewed funding listings.
+- `src/opportunities.mjs`: schema, date handling, status, profile screening, filters and calendar export.
+- `src/model.mjs`: legacy example validation and filtering retained for backwards compatibility.
 
-## Data and provenance
+Funding information is summarized from the cited first-party pages. A source-reviewed entry is a dated snapshot, not a real-time confirmation that an application still works. A general application portal is not an advertised open call. For an explicitly rolling intake, the original source must say submissions are accepted year-round or on a rolling basis. For procurement, read the original tender conditions, not just the portal. Do not interpret a donor's historical aggregate expenditure as the amount of an individual grant.
 
-`data/grants.json` is the editable dataset. Each record includes an ID, title, sector, funding type, regions, example organisation types, description, eligibility notes, source name/URL, application URL, deadline, amount in INR and status. The schema validator intentionally accepts only illustrative records and requires application URL, deadline and amount to be null.
-
-Official reference sites include:
-- [NGO Darpan](https://ngodarpan.gov.in/) (government grant portal directory)
-- [e-Anudaan](https://grants-msje.gov.in/) and [Social Justice schemes](https://socialjustice.gov.in/schemes)
-- [National CSR eXchange](https://csrxchange.gov.in/)
-- [Ministry of Health and Family Welfare](https://mohfw.gov.in/)
-- [Ministry of Skill Development and Entrepreneurship](https://www.msde.gov.in/)
-
-These are references for research only, not sources of verified live grant calls. They were identified from official government pages on 30 December 2026. Their availability and programme requirements may change.
-
-## Development and tests
+## Source discovery
 
 ```sh
-node --test tests/model.test.mjs
+python3 scripts/discover.py --output research-report.json
 ```
 
-Requires Node.js 20+; no npm dependencies are needed for the unit tests. Tests cover validation, search, combined filters, region matching, saved records, sorting, and unsafe URLs.
+The script checks curated public HTML directories, respects robots restrictions, limits request sizes, skips unsupported or blocked sources, and reports same-origin candidate links with funding/procurement terms. Use `--previous previous-report.json` to compare candidate fingerprints. It does not bypass logins or CAPTCHAs, submit applications, infer deadlines, or alter any public funding records.
 
-- `index.html`: user interface
-- `src/styles.css`: responsive styles
-- `src/app.mjs`: browser interaction
-- `src/model.mjs`: pure filtering and validation
-- `data/grants.json`: illustrative records
-- `tests/`: tests
+A scheduled workflow, **Funding source discovery**, is proposed to run daily at 09:00 IST (03:30 UTC), and can be triggered manually from GitHub Actions after merge. Scheduled workflows run according to GitHub availability and repository settings. Each successful run uploads an unreviewed JSON report as a workflow artifact retained for 14 days. The workflow does not automatically commit discoveries, send notifications, or guarantee continuous monitoring. Check and download the report in Actions, verify candidates against official notices, then open a data pull request.
 
-## Contribute
+## Privacy
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for reporting issues, proposing actual grants and making code changes. Contributions should be evidence-based and must not misrepresent grant availability.
+The optional profile and saved record IDs are stored in the visitor's own browser, if local storage is available. They are not sent to this project, and are not synced. No registration numbers, financial documents, private contacts, credentials, or personal beneficiary data should be entered. Clearing browser storage removes the saved profile and records. Official external links are governed by the destination's own privacy terms.
 
-## Licence
+## Tests
 
-The existing [MIT licence](LICENSE) covers the original software and example dataset. External websites and source material retain their own terms; do not copy third-party content without permission.
+```sh
+node --test tests/*.test.mjs
+python3 -m unittest discover -s tests -p 'test_*.py'
+```
+
+Use Node.js 20+ for JavaScript tests. These test sample-data isolation, source schema, deadline cutoffs, stale review dates, eligibility screening, regional and saved filters, calendar reminders, safe links and robots-aware discovery with fixtures. Network discovery and browser rendering should also be verified in the deployment environment.
+
+## Contributions and licence
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). The existing [MIT License](LICENSE) covers the original software and original summaries/examples; external pages and source documents retain their own terms. This repository is not affiliated with the funders, government or OpenAI.

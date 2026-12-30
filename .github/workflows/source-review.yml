@@ -1,0 +1,25 @@
+name: Funding source discovery
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 3 * * *'
+permissions:
+  contents: read
+jobs:
+  source-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test discovery and data
+        run: |
+          node --test tests/*.test.mjs
+          python3 -m unittest discover -s tests -p 'test_*.py'
+      - name: Collect public research candidates
+        run: python3 scripts/discover.py --output research-report.json
+      - name: Save unreviewed candidate report
+        uses: actions/upload-artifact@v4
+        with:
+          name: funding-source-candidates
+          path: research-report.json
+          retention-days: 14

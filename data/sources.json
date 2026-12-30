@@ -1,0 +1,318 @@
+[
+  {
+    "id": "csr-exchange",
+    "title": "National CSR eXchange",
+    "funder": "National CSR eXchange",
+    "kind": "CSR source",
+    "sectors": [
+      "Healthcare",
+      "Hospital equipment",
+      "Education",
+      "Social welfare",
+      "Environment",
+      "Skill development"
+    ],
+    "regions": [
+      "India-wide"
+    ],
+    "mode": "directory",
+    "summary": "Government-run corporate and implementing-agency marketplace. A valid CSR registration number is needed for implementing-agency registration; posting a project does not guarantee a donor.",
+    "eligibility": "Check the current official notice or partner requirements. This entry is a research source, not an active grant call.",
+    "sourceUrl": "https://csrxchange.gov.in/",
+    "applicationUrl": null,
+    "checkedOn": "2026-12-30",
+    "requirements": [
+      "CSR-1"
+    ],
+    "orgTypes": [],
+    "deadline": null,
+    "opens": null,
+    "amount": null,
+    "contactUrl": null,
+    "geographyNote": null
+  },
+  {
+    "id": "wipro-health",
+    "title": "Wipro Foundation – community healthcare",
+    "funder": "Wipro Foundation – community healthcare",
+    "kind": "CSR donor",
+    "sectors": [
+      "Healthcare"
+    ],
+    "regions": [
+      "Karnataka",
+      "Tamil Nadu",
+      "Maharashtra",
+      "Telangana",
+      "Andhra Pradesh",
+      "Kerala",
+      "West Bengal",
+      "Odisha",
+      "Delhi",
+      "Haryana",
+      "Uttar Pradesh"
+    ],
+    "mode": "directory",
+    "summary": "Partner criteria include three years of primary-healthcare work and proximity to Wipro operations. Supports operating and staffing costs, not capital equipment or individual treatment.",
+    "eligibility": "Check the current official notice or partner requirements. This entry is a research source, not an active grant call.",
+    "sourceUrl": "https://www.wiprofoundation.org/healthcare_programs/community-healthcare-program/",
+    "applicationUrl": null,
+    "checkedOn": "2026-12-30",
+    "requirements": [
+      "12A/12AB",
+      "80G"
+    ],
+    "orgTypes": [],
+    "deadline": null,
+    "opens": null,
+    "amount": null,
+    "contactUrl": null,
+    "geographyNote": "Specific cities near Wipro offices only; check source."
+  },
+  {
+    "id": "sbi-rfp",
+    "title": "SBI Foundation – requests for proposals",
+    "funder": "SBI Foundation – requests for proposals",
+    "kind": "CSR donor",
+    "sectors": [
+      "Healthcare",
+      "Education",
+      "Environment",
+      "Social welfare"
+    ],
+    "regions": [
+      "India-wide"
+    ],
+    "mode": "directory",
+    "summary": "Monitor the foundation's proposal notices and check each call's eligibility and deadline.",
+    "eligibility": "Check the current official notice or partner requirements. This entry is a research source, not an active grant call.",
+    "sourceUrl": "https://sbifoundation.in/Request-for-Proposals",
+    "applicationUrl": null,
+    "checkedOn": "2026-12-30",
+    "requirements": [],
+    "orgTypes": [],
+    "deadline": null,
+    "opens": null,
+    "amount": null,
+    "contactUrl": null,
+    "geographyNote": null
+  },
+  {
+    "id": "hcl-grant",
+    "title": "HCLFoundation – HCLTech Grant",
+    "funder": "HCLFoundation – HCLTech Grant",
+    "kind": "CSR donor",
+    "sectors": [
+      "Healthcare",
+      "Education",
+      "Environment"
+    ],
+    "regions": [
+      "India-wide"
+    ],
+    "mode": "directory",
+    "summary": "Competitive grant programme for community-focused initiatives. Its earlier programme documentation is not evidence of an open 2027 cycle.",
+    "eligibility": "Check the current official notice or partner requirements. This entry is a research source, not an active grant call.",
+    "sourceUrl": "https://www.hclfoundation.org/",
+    "applicationUrl": null,
+    "checkedOn": "2026-12-30",
+    "requirements": [],
+    "orgTypes": [],
+    "deadline": null,
+    "opens": null,
+    "amount": null,
+    "contactUrl": null,
+    "geographyNote": null
+  },
+  {
+    "id": "rotary-partner",
+    "title": "Rotary International – grant partnerships",
+    "funder": "Rotary International – grant partnerships",
+    "kind": "Philanthropic partner",
+    "sectors": [
+      "Healthcare",
+      "Hospital equipment",
+      "Education",
+      "Social welfare"
+    ],
+    "regions": [
+      "India-wide"
+    ],
+    "mode": "directory",
+    "summary": "Potential partnership through an eligible Rotary or Rotaract club. NGO or hospital beneficiaries should discuss a sustainable project with a club; this is not a direct NGO grant application.",
+    "eligibility": "Check the current official notice or partner requirements. This entry is a research source, not an active grant call.",
+    "sourceUrl": "https://www.rotary.org/get-involved/our-programs/grants",
+    "applicationUrl": null,
+    "checkedOn": "2026-12-30",
+    "requirements": [],
+    "orgTypes": [],
+    "deadline": null,
+    "opens": null,
+    "amount": null,
+    "contactUrl": null,
+    "geographyNote": null
+  },
+  {
+    "id": "jktenders",
+    "title": "Jammu and Kashmir eProcurement",
+    "funder": "Jammu and Kashmir eProcurement",
+    "kind": "Tender / EOI portal",
+    "sectors": [
+      "Healthcare",
+      "Hospital equipment",
+      "Skill development",
+      "Social welfare"
+    ],
+    "regions": [
+      "Jammu and Kashmir"
+    ],
+    "mode": "directory",
+    "summary": "Search current procurement notices, corrigenda and bid deadlines. Tenders are contracts with separate bidding and financial requirements, not grants.",
+    "eligibility": "Check the current official notice or partner requirements. This entry is a research source, not an active grant call.",
+    "sourceUrl": "https://jktenders.gov.in/",
+    "applicationUrl": null,
+    "checkedOn": "2026-12-30",
+    "requirements": [],
+    "orgTypes": [],
+    "deadline": null,
+    "opens": null,
+    "amount": null,
+    "contactUrl": null,
+    "geographyNote": null
+  },
+  {
+    "id": "cppp",
+    "title": "Central Public Procurement Portal",
+    "funder": "Central Public Procurement Portal",
+    "kind": "Tender / EOI portal",
+    "sectors": [
+      "Healthcare",
+      "Hospital equipment",
+      "Skill development",
+      "Social welfare"
+    ],
+    "regions": [
+      "India-wide"
+    ],
+    "mode": "directory",
+    "summary": "Official central government procurement and e-publishing directory; search tender notices and read complete bidding conditions.",
+    "eligibility": "Check the current official notice or partner requirements. This entry is a research source, not an active grant call.",
+    "sourceUrl": "https://eprocure.gov.in/",
+    "applicationUrl": null,
+    "checkedOn": "2026-12-30",
+    "requirements": [],
+    "orgTypes": [],
+    "deadline": null,
+    "opens": null,
+    "amount": null,
+    "contactUrl": null,
+    "geographyNote": null
+  },
+  {
+    "id": "e-anudaan",
+    "title": "Ministry of Social Justice e-Anudaan",
+    "funder": "Ministry of Social Justice e-Anudaan",
+    "kind": "Government source",
+    "sectors": [
+      "Social welfare",
+      "Healthcare",
+      "Livelihoods"
+    ],
+    "regions": [
+      "India-wide"
+    ],
+    "mode": "directory",
+    "summary": "Research scheme-specific NGO grant windows and fresh-proposal notices. Portal access is not evidence applications are currently open.",
+    "eligibility": "Check the current official notice or partner requirements. This entry is a research source, not an active grant call.",
+    "sourceUrl": "https://grants-msje.gov.in/",
+    "applicationUrl": null,
+    "checkedOn": "2026-12-30",
+    "requirements": [],
+    "orgTypes": [],
+    "deadline": null,
+    "opens": null,
+    "amount": null,
+    "contactUrl": null,
+    "geographyNote": null
+  },
+  {
+    "id": "ngodarpan",
+    "title": "NGO Darpan",
+    "funder": "NGO Darpan",
+    "kind": "Government source",
+    "sectors": [
+      "Social welfare",
+      "Healthcare",
+      "Education",
+      "Skill development"
+    ],
+    "regions": [
+      "India-wide"
+    ],
+    "mode": "directory",
+    "summary": "Reference directory and ministry grant-application links for nonprofits. A Darpan ID is not a funding approval.",
+    "eligibility": "Check the current official notice or partner requirements. This entry is a research source, not an active grant call.",
+    "sourceUrl": "https://ngodarpan.gov.in/",
+    "applicationUrl": null,
+    "checkedOn": "2026-12-30",
+    "requirements": [],
+    "orgTypes": [],
+    "deadline": null,
+    "opens": null,
+    "amount": null,
+    "contactUrl": null,
+    "geographyNote": null
+  },
+  {
+    "id": "msde",
+    "title": "Skill Development Ministry",
+    "funder": "Skill Development Ministry",
+    "kind": "Government source",
+    "sectors": [
+      "Skill development",
+      "Livelihoods"
+    ],
+    "regions": [
+      "India-wide"
+    ],
+    "mode": "directory",
+    "summary": "Investigate the ministry's tenders, programmes and training-partner requirements; use current notices.",
+    "eligibility": "Check the current official notice or partner requirements. This entry is a research source, not an active grant call.",
+    "sourceUrl": "https://www.msde.gov.in/",
+    "applicationUrl": null,
+    "checkedOn": "2026-12-30",
+    "requirements": [],
+    "orgTypes": [],
+    "deadline": null,
+    "opens": null,
+    "amount": null,
+    "contactUrl": null,
+    "geographyNote": null
+  },
+  {
+    "id": "icmr-calls",
+    "title": "ICMR – Calls for proposals",
+    "funder": "ICMR – Calls for proposals",
+    "kind": "Government source",
+    "sectors": [
+      "Research",
+      "Healthcare"
+    ],
+    "regions": [
+      "India-wide"
+    ],
+    "mode": "directory",
+    "summary": "Monitor official research solicitations and corrigenda rather than assuming eligibility for every call.",
+    "eligibility": "Check the current official notice or partner requirements. This entry is a research source, not an active grant call.",
+    "sourceUrl": "https://www.icmr.gov.in/call-for-proposals",
+    "applicationUrl": null,
+    "checkedOn": "2026-12-30",
+    "requirements": [],
+    "orgTypes": [],
+    "deadline": null,
+    "opens": null,
+    "amount": null,
+    "contactUrl": null,
+    "geographyNote": null
+  }
+]

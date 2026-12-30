@@ -3,61 +3,62 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="An open-source directory for exploring NGO funding pathways in India.">
+  <meta name="description" content="Find source-reviewed funding opportunities, hospital grants and CSR pathways for nonprofits in India.">
   <title>Open NGO Grants India</title>
   <link rel="stylesheet" href="src/styles.css">
   <script type="module" src="src/app.mjs"></script>
 </head>
 <body>
-  <a class="skip" href="#results">Skip to results</a>
-  <header class="topbar">
-    <div class="wrap topbar-inner">
-      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↗</span><span>Open NGO Grants <small>India</small></span></a>
-      <a class="repo" href="https://github.com/askirfanattari/openngogrants" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+<a class="skip" href="#content">Skip to results</a>
+<header class="topbar"><div class="wrap topbar-inner">
+  <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↗</span><span>Open NGO Grants <small>India</small></span></a>
+  <nav aria-label="Main navigation"><button data-view="opportunities" aria-current="page">Opportunities</button><button data-view="sources">Funding sources</button><button data-view="dashboard">My workspace</button></nav>
+  <a class="repo" href="https://github.com/askirfanattari/openngogrants" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+</div></header>
+<main class="wrap" id="content">
+  <div class="intro">
+    <div><p class="eyebrow">INDIA'S NONPROFIT FUNDING DIRECTORY</p><h1>Find the right support<br>for your next project.</h1><p>Research grants, hospital equipment support, CSR partners and government calls with original source links and clear screening criteria.</p></div>
+    <div class="quick" aria-label="Quick filters"><h2>Explore by purpose</h2><button data-quick="Hospital equipment">Hospital equipment <span>↗</span></button><button data-quick="Healthcare">Healthcare grants <span>↗</span></button><button data-quick="Jammu and Kashmir">Jammu &amp; Kashmir <span>↗</span></button><button data-quick="tenders">Government tenders &amp; EOIs <span>↗</span></button></div>
+  </div>
+  <div class="stats" aria-label="Directory summary"><div><span>Funding routes</span><strong id="stat-routes">—</strong></div><div><span>Published date windows</span><strong id="stat-dated">—</strong></div><div><span>Source directory</span><strong id="stat-sources">—</strong></div><div><span>Saved records</span><strong id="stat-saved">—</strong></div></div>
+  <div id="data-notice" class="notice" role="status"><strong>Review before applying.</strong> Listings are source-reviewed snapshots, not a real-time confirmation or guarantee of funding. Follow the official notice and recheck eligibility and deadlines.</div>
+  <section id="browse-view" class="workspace">
+    <aside class="filters" aria-label="Filters">
+      <div class="filter-title"><h2>Filters</h2><button type="button" id="reset" class="text-button">Reset all</button></div>
+      <form id="filters">
+        <label for="search">Search</label><input id="search" type="search" placeholder="e.g. hospital or CSR">
+        <label for="sector">Cause area</label><select id="sector"><option value="">All causes</option></select>
+        <label for="kind">Funding / source type</label><select id="kind"><option value="">All types</option></select>
+        <label for="region">State / UT</label><select id="region"><option value="">All regions</option></select>
+        <p class="hint">Includes India-wide pathways; regional eligibility may be narrower.</p>
+        <label for="status">Application status</label><select id="status"><option value="">Any status</option><option>Within published window</option><option>Rolling intake</option><option>Application route</option><option>Needs recheck</option><option>Deadline passed</option><option>Not started</option></select>
+        <label class="check"><input type="checkbox" id="saved-only"> Saved records only</label>
+        <label class="check"><input type="checkbox" id="fit-only"> Potential profile matches</label>
+      </form>
+      <button type="button" class="outline wide" id="edit-profile">Set up my NGO profile</button>
+      <p class="hint">Screening is advisory, not a legal or funder eligibility decision.</p>
+    </aside>
+    <section id="results" aria-label="Results" tabindex="-1"><div class="results-head">
+      <div><h2 id="view-title">Funding opportunities</h2><p id="count" role="status" aria-live="polite">Loading records…</p></div>
+      <div class="sort"><label for="sort">Sort</label><select id="sort"><option value="deadline">Deadline / relevance</option><option value="title">Title A–Z</option></select></div>
+    </div><div id="cards" class="cards"></div><div class="empty" id="empty" hidden><h3>No matching records</h3><p>Try another search or reset the filters.</p><button id="empty-reset" type="button">Clear filters</button></div></section>
+  </section>
+  <section id="dashboard-view" hidden class="dashboard">
+    <div class="profile panel"><h2>My NGO profile</h2><p>Enter broad organisation details to screen funding routes. No uploads, IDs, account credentials or beneficiary information are needed. Your profile stays in this browser.</p>
+      <form id="profile-form"><div class="field-grid">
+        <div><label for="p-org">Organisation type</label><select id="p-org"><option value="">Not specified</option></select></div>
+        <div><label for="p-region">Project state / UT</label><select id="p-region"><option value="">Not specified</option></select></div>
+        <div><label for="p-sector">Primary cause</label><select id="p-sector"><option value="">Not specified</option></select></div>
+      </div><h3>Registration checklist</h3><div id="doc-fields" class="field-grid"></div>
+      <div class="action-row"><button type="submit" class="primary">Save profile</button><button type="button" id="clear-profile" class="outline">Clear profile</button><span id="profile-message" role="status"></span></div></form>
     </div>
-  </header>
-  <main class="wrap">
-    <section class="intro">
-      <div><h1>Find funding pathways<br>for your nonprofit.</h1><p>Explore government, CSR and philanthropic funding themes across India, and find official sources for further research.</p></div>
-      <div class="notice"><strong>Illustrative dataset</strong><p>This initial directory contains examples, not confirmed open grants. No deadline, funding amount or eligibility is verified. Always check the official source before applying.</p></div>
-    </section>
-    <div class="workspace">
-      <aside class="filters" aria-label="Grant filters">
-        <div class="filter-title"><h2>Filters</h2><button type="button" id="reset" class="text-button">Reset all</button></div>
-        <form id="filters">
-          <label for="search">Search</label>
-          <input id="search" type="search" placeholder="e.g. hospital, skills, relief">
-          <label for="sector">Cause area</label><select id="sector"><option value="">All cause areas</option></select>
-          <label for="type">Funding type</label><select id="type"><option value="">All funding types</option></select>
-          <label for="region">State / UT</label><select id="region"><option value="">All regions</option></select>
-          <p class="hint">Regional results also include India-wide examples.</p>
-          <label for="org">Organisation type</label><select id="org"><option value="">All organisation types</option></select>
-          <label class="check"><input type="checkbox" id="saved-only"> Show saved records only</label>
-        </form>
-        <p class="hint">Organisation types are example screening tags, not eligibility determinations.</p>
-      </aside>
-      <section id="results" aria-label="Matching records" tabindex="-1">
-        <div class="results-head">
-          <div><h2>Explore the directory</h2><p id="count" role="status" aria-live="polite">Loading records…</p></div>
-          <div class="sort"><label for="sort">Sort</label><select id="sort"><option value="title">Title A–Z</option><option value="sector">Cause area</option></select></div>
-        </div>
-        <div id="cards" class="cards"></div>
-        <div id="empty" class="empty" hidden><h3>No matching records</h3><p>Try a different keyword or reset the filters.</p><button type="button" id="empty-reset">Clear filters</button></div>
-        <p id="error" class="error" role="alert" hidden></p>
-        <noscript>Enable JavaScript to search this directory.</noscript>
-      </section>
-    </div>
-    <section class="sources" aria-labelledby="source-title">
-      <h2 id="source-title">Official starting points</h2>
-      <p>These portals are research starting points, not confirmation that any example is funded or accepting applications.</p>
-      <div class="source-grid">
-        <a href="https://ngodarpan.gov.in/" target="_blank" rel="noopener noreferrer">NGO Darpan <span>↗</span></a>
-        <a href="https://grants-msje.gov.in/" target="_blank" rel="noopener noreferrer">e-Anudaan <span>↗</span></a>
-        <a href="https://csrxchange.gov.in/" target="_blank" rel="noopener noreferrer">National CSR eXchange <span>↗</span></a>
-        <a href="https://www.msde.gov.in/" target="_blank" rel="noopener noreferrer">Skill Development Ministry <span>↗</span></a>
-      </div>
-    </section>
-  </main>
-  <footer class="wrap footer"><span>Open NGO Grants India · MIT-licensed community project</span><a href="https://github.com/askirfanattari/openngogrants/issues" target="_blank" rel="noopener noreferrer">Suggest a correction or listing ↗</a></footer>
+    <div class="panel"><div class="results-head"><div><h2>Saved funding records</h2><p id="saved-count">No saved records</p></div><button type="button" id="show-matches" class="outline">Find potential matches</button></div><div id="saved-cards" class="cards"></div><div id="saved-empty" class="empty">Save a record to keep track of it here.</div></div>
+    <div class="panel"><h2>Upcoming deadlines</h2><p>Saved dated calls only. Download a calendar event with a one-day reminder; this app does not send background push or email alerts.</p><div id="deadlines"></div></div>
+  </section>
+  <p id="error" role="alert" class="error" hidden></p>
+  <noscript>Enable JavaScript to use this directory.</noscript>
+  <section class="panel methodology"><h2>About this directory</h2><p>Application route means the funder publishes instructions without a confirmed closing date. The source directory lists research leads rather than funding offers. Published windows use the cited date; availability may change. Stale records are flagged after 30 days.</p><p><a href="https://github.com/askirfanattari/openngogrants/actions" target="_blank" rel="noopener noreferrer">Source monitoring reports ↗</a> · <a href="https://github.com/askirfanattari/openngogrants/issues" target="_blank" rel="noopener noreferrer">Suggest a listing or correction ↗</a></p><details><summary>Original illustrative examples</summary><p>For demonstration only, not verified funding offers.</p><ul id="examples"></ul></details></section>
+</main>
+<footer class="wrap footer"><span>Open NGO Grants India · MIT-licensed independent project</span><a href="https://github.com/askirfanattari/openngogrants" target="_blank" rel="noopener noreferrer">Source code on GitHub ↗</a></footer>
 </body>
 </html>
