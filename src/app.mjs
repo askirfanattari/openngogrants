@@ -1,3 +1,4 @@
+import {validateFeed,filterDaily,freshFeed} from "./daily-feed.mjs";
 import {safeHttpsUrl,validateRecords} from "./model.mjs";
 import {validateReviewed,classification,daysRemaining,assess,filterReviewed,calendarReminder,REGIONS,ORGS,DOCUMENTS} from "./opportunities.mjs";
 const $=id=>document.getElementById(id);
@@ -5,6 +6,7 @@ const KEY="openngogrants.v2";
 function readStorage(k,fallback){try{return JSON.parse(localStorage.getItem(k))??fallback}catch{return fallback}}
 function writeStorage(k,value){try{localStorage.setItem(k,JSON.stringify(value));return true}catch{return false}}
 let opportunities=[],sources=[],current="opportunities";
+let daily={schema:1,checkedAt:null,sources:[],leads:[]};
 const rawSaved=readStorage(KEY+".saved",[]);
 let saved=new Set(Array.isArray(rawSaved)?rawSaved.filter(x=>typeof x==="string"):[]);
 let profile=readStorage(KEY+".profile",{});if(!profile||typeof profile!=="object"||Array.isArray(profile))profile={};
@@ -60,12 +62,12 @@ function configureBrowse(){
 function setView(view,keep=false){
   current=view;
   for(const b of document.querySelectorAll("[data-view]")){if(b.dataset.view===view)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")}
-  $("browse-view").hidden=view==="dashboard";$("dashboard-view").hidden=view!=="dashboard";
-  if(view!=="dashboard"){
+  $("browse-view").hidden=view==="dashboard"||view==="daily";$("dashboard-view").hidden=view!=="dashboard";$("daily-view").hidden=view!=="daily";
+  if(view!=="dashboard"&&view!=="daily"){
     configureBrowse();if(!keep)resetFilters();
     $("view-title").textContent=view==="sources"?"CSR, donor and government sources":"Funding opportunities";
   }
-  else syncProfileForm();
+  else if(view==="dashboard") syncProfileForm();
   render();
 }
 function render(){
@@ -74,6 +76,8 @@ function render(){
   $("stat-sources").textContent=String(sources.length);
   const all=[...opportunities,...sources];
   $("stat-saved").textContent=String(all.filter(r=>saved.has(r.id)).length);
+  $("stat-daily").textContent=daily.checkedAt?String(filterDaily(daily).length):"—";
+  if(current==="daily"){renderDaily();return;}
   if(current==="dashboard"){
     const matches=all.filter(r=>saved.has(r.id));
     $("saved-count").textContent=matches.length+" saved record(s)";
@@ -100,6 +104,21 @@ function setupProfile(){
   $("profile-form").addEventListener("submit",e=>{e.preventDefault();const docs={};for(const s of $("doc-fields").querySelectorAll("select"))docs[s.dataset.doc]=s.value;profile={orgType:$("p-org").value,region:$("p-region").value,sector:$("p-sector").value,docs};const persisted=writeStorage(KEY+".profile",profile);$("profile-message").textContent=persisted?"Profile saved in this browser.":"Browser storage unavailable; session only.";render()});
   $("clear-profile").addEventListener("click",()=>{profile={};writeStorage(KEY+".profile",{});syncProfileForm();$("profile-message").textContent="Profile cleared.";render()});
 }
+function renderDaily(){
+  const results=filterDaily(daily,{search:$("daily-search").value,region:$("daily-region").value,sector:$("daily-sector").value,kind:$("daily-kind").value,dated:$("daily-dated").checked});
+  const fresh=freshFeed(daily),checked=daily.sources.filter(s=>s.status==="public-page-checked"||s.status==="captcha-limited").length;
+  $("daily-meta").textContent=daily.checkedAt?results.length+" matching leads · "+checked+" of "+daily.sources.length+" source pages accessible · last scan "+formatDate(daily.checkedAt)+(fresh?"":" · scan stale, recheck source"):"No automated scan has been published yet.";
+  $("daily-results").replaceChildren(...results.map(r=>{
+    const node=el("article",undefined,"card");
+    node.append(el("span",!fresh?"Stale snapshot — recheck":r.deadline?"Published date found — verify":"Unverified lead","badge caution"),el("p",r.sourceName,"funder"),el("h3",r.title));
+    const tags=el("div",undefined,"tags");for(const t of [r.region,r.kind,...r.sectors])tags.append(el("span",t,"tag"));node.append(tags);
+    node.append(el("p",r.deadline?"Published date: "+r.deadline+" (confirm time and amendments)":"No closing date established."),el("p","Funding amount and NGO eligibility not established by this scan."));
+    if(r.evidence)node.append(el("p",r.evidence,"hint"));
+    const actions=el("div",undefined,"card-actions");actions.append(link("Official notice / page ↗",r.url,"source-link"));if(r.url!==r.sourceUrl)actions.append(link("Source listing ↗",r.sourceUrl,"source-link"));node.append(actions);return node;
+  }));
+  $("daily-empty").hidden=results.length>0;
+  $("daily-coverage").replaceChildren(...daily.sources.map(s=>el("li",s.name+" — "+s.status+" ("+s.count+" leads)")));
+}
 async function load(path){const response=await fetch(path);if(!response.ok)throw Error(path);return response.json()}
 async function init(){
   try{
@@ -108,12 +127,17 @@ async function init(){
     if(new Set([...opportunities,...sources].map(x=>x.id)).size!==opportunities.length+sources.length)throw Error("Duplicate ID across sources");
     for(const r of examples)$("examples").append(el("li",r.title+" — illustrative only"));
     fillSelect("region",REGIONS,"All regions");setupProfile();
+    try{daily=validateFeed(await load("data/daily-feed.json"));}catch(err){console.warn("Daily feed unavailable",err)}
+    fillSelect("daily-region",REGIONS,"All locations");
+    fillSelect("daily-sector",unique(daily.leads,"sectors"),"All causes");
+    fillSelect("daily-kind",unique(daily.leads,"kind"),"All categories");
+    for(const id of ["daily-search","daily-region","daily-sector","daily-kind","daily-dated"])$(id).addEventListener("input",renderDaily);
     for(const b of document.querySelectorAll("[data-view]"))b.addEventListener("click",()=>setView(b.dataset.view));
     for(const b of document.querySelectorAll("[data-quick]"))b.addEventListener("click",()=>{let q=b.dataset.quick;setView(q==="tenders"?"sources":"opportunities");if(q==="tenders")$("kind").value="Tender / EOI portal";else if(q==="Jammu and Kashmir")$("region").value=q;else $("sector").value=q;render();$("results").focus()});
     $("filters").addEventListener("input",render);$("filters").addEventListener("submit",e=>e.preventDefault());$("sort").addEventListener("change",render);
     for(const id of ["reset","empty-reset"])$(id).addEventListener("click",()=>{resetFilters();render();$("search").focus()});
     $("edit-profile").addEventListener("click",()=>setView("dashboard"));$("show-matches").addEventListener("click",()=>{setView("opportunities");$("fit-only").checked=true;render()});
-    setView("opportunities");
+    setView("daily");
   }catch(err){console.error(err);$("error").hidden=false;$("error").textContent="Directory unavailable. Start a local HTTP server from the project folder and verify the JSON files; do not open index.html directly.";$("count").textContent="Unable to load records."}
 }
 init();

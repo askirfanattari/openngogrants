@@ -1,0 +1,10 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {filterDaily,validateFeed,freshFeed,istToday} from "../src/daily-feed.mjs";
+const now=new Date("2026-12-30T20:00:00+05:30");
+const base={id:"a",sourceId:"s",title:"NGO healthcare call",sourceName:"Fixture",region:"Jammu and Kashmir",kind:"Grant / partnership source",sectors:["Healthcare"],url:"https://example.org/notice",sourceUrl:"https://example.org/notices",deadline:null,opens:null,status:"unverified-lead"};
+const feed={schema:1,checkedAt:"2026-12-30T03:30:00Z",sources:[{id:"s"}],leads:[base,{...base,id:"b",deadline:"2027-01-10",status:"published-date-found"},{...base,id:"c",deadline:"2026-12-29",status:"published-date-found"}]};
+test("expired dates hidden; undated leads never count as dated",()=>{assert.deepEqual(filterDaily(feed,{},now).map(r=>r.id),["a","b"]);assert.deepEqual(filterDaily(feed,{dated:true},now).map(r=>r.id),["b"]);});
+test("stale snapshots cannot populate fresh dated filter",()=>{assert.equal(freshFeed(feed,new Date("2027-01-03")),false);assert.equal(filterDaily(feed,{dated:true},new Date("2027-01-03")).length,0);});
+test("validate source ownership and safe links; regional filters work",()=>{const result=validateFeed({...feed,leads:[...feed.leads,{...base,id:"bad",url:"javascript:alert(1)"},{...base,id:"bad2",sourceId:"other"}]});assert.equal(result.leads.length,3);assert.equal(filterDaily(result,{region:"Kerala"},now).length,0);});
+test("IST date switches at local midnight",()=>assert.equal(istToday(new Date("2026-12-30T19:00:00Z")),"2026-12-31"));

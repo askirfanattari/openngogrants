@@ -12,7 +12,7 @@
 <a class="skip" href="#content">Skip to results</a>
 <header class="topbar"><div class="wrap topbar-inner">
   <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↗</span><span>Open NGO Grants <small>India</small></span></a>
-  <nav aria-label="Main navigation"><button data-view="opportunities" aria-current="page">Opportunities</button><button data-view="sources">Funding sources</button><button data-view="dashboard">My workspace</button></nav>
+  <nav aria-label="Main navigation"><button data-view="daily">Daily discoveries</button><button data-view="opportunities" aria-current="page">Opportunities</button><button data-view="sources">Funding sources</button><button data-view="dashboard">My workspace</button></nav>
   <a class="repo" href="https://github.com/askirfanattari/openngogrants" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
 </div></header>
 <main class="wrap" id="content">
@@ -20,7 +20,7 @@
     <div><p class="eyebrow">INDIA'S NONPROFIT FUNDING DIRECTORY</p><h1>Find the right support<br>for your next project.</h1><p>Research grants, hospital equipment support, CSR partners and government calls with original source links and clear screening criteria.</p></div>
     <div class="quick" aria-label="Quick filters"><h2>Explore by purpose</h2><button data-quick="Hospital equipment">Hospital equipment <span>↗</span></button><button data-quick="Healthcare">Healthcare grants <span>↗</span></button><button data-quick="Jammu and Kashmir">Jammu &amp; Kashmir <span>↗</span></button><button data-quick="tenders">Government tenders &amp; EOIs <span>↗</span></button></div>
   </div>
-  <div class="stats" aria-label="Directory summary"><div><span>Funding routes</span><strong id="stat-routes">—</strong></div><div><span>Published date windows</span><strong id="stat-dated">—</strong></div><div><span>Source directory</span><strong id="stat-sources">—</strong></div><div><span>Saved records</span><strong id="stat-saved">—</strong></div></div>
+  <div class="stats" aria-label="Directory summary"><div><span>Funding routes</span><strong id="stat-routes">—</strong></div><div><span>Published date windows</span><strong id="stat-dated">—</strong></div><div><span>Source directory</span><strong id="stat-sources">—</strong></div><div><span>Saved records</span><strong id="stat-saved">—</strong></div><div><span>Daily discovered leads</span><strong id="stat-daily">—</strong></div></div>
   <div id="data-notice" class="notice" role="status"><strong>Review before applying.</strong> Listings are source-reviewed snapshots, not a real-time confirmation or guarantee of funding. Follow the official notice and recheck eligibility and deadlines.</div>
   <section id="browse-view" class="workspace">
     <aside class="filters" aria-label="Filters">
@@ -42,6 +42,23 @@
       <div><h2 id="view-title">Funding opportunities</h2><p id="count" role="status" aria-live="polite">Loading records…</p></div>
       <div class="sort"><label for="sort">Sort</label><select id="sort"><option value="deadline">Deadline / relevance</option><option value="title">Title A–Z</option></select></div>
     </div><div id="cards" class="cards"></div><div class="empty" id="empty" hidden><h3>No matching records</h3><p>Try another search or reset the filters.</p><button id="empty-reset" type="button">Clear filters</button></div></section>
+  </section>
+  <section id="daily-view" hidden class="dashboard">
+    <div class="panel">
+      <div class="results-head"><div><h2>Daily funding discoveries</h2><p id="daily-meta" role="status">Checking feed…</p></div></div>
+      <p>This feed is generated automatically from public government, CSR and foundation pages. A published deadline does not confirm an open application or NGO eligibility. Recheck the original notice and any cancellation or amendment.</p>
+      <div class="field-grid">
+        <div><label for="daily-search">Search notices</label><input id="daily-search" type="search" placeholder="NGO, health, skills, EOI"></div>
+        <div><label for="daily-region">Source state / UT</label><select id="daily-region"><option value="">All locations</option></select></div>
+        <div><label for="daily-sector">Cause area (title-based)</label><select id="daily-sector"><option value="">All causes</option></select></div>
+        <div><label for="daily-kind">Source category</label><select id="daily-kind"><option value="">All categories</option></select></div>
+      </div>
+      <label class="check"><input type="checkbox" id="daily-dated"> Only records with a future or today's published date from a recent scan</label>
+      <p class="hint">Location is source coverage, not project eligibility. Undated leads are not verified open calls.</p>
+    </div>
+    <div id="daily-results" class="cards"></div>
+    <p id="daily-empty" class="empty" hidden>No matching records in the current automated snapshot. Try removing filters or explore source-reviewed pathways.</p>
+    <div class="panel"><details><summary>Scan coverage and unavailable sources</summary><p class="hint">Only accessible public pages are checked. No CAPTCHA, login or robots restrictions are bypassed.</p><ul id="daily-coverage"></ul></details></div>
   </section>
   <section id="dashboard-view" hidden class="dashboard">
     <div class="profile panel"><h2>My NGO profile</h2><p>Enter broad organisation details to screen funding routes. No uploads, IDs, account credentials or beneficiary information are needed. Your profile stays in this browser.</p>

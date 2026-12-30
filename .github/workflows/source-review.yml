@@ -1,25 +1,48 @@
-name: Funding source discovery
+name: Daily funding discovery and Pages deployment
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
   schedule:
     - cron: '30 3 * * *'
 permissions:
   contents: read
+concurrency:
+  group: pages-daily
+  cancel-in-progress: false
 jobs:
-  source-review:
+  scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
-      - name: Test discovery and data
+      - name: Test application and public-source parser
         run: |
           node --test tests/*.test.mjs
           python3 -m unittest discover -s tests -p 'test_*.py'
-      - name: Collect public research candidates
-        run: python3 scripts/discover.py --output research-report.json
-      - name: Save unreviewed candidate report
-        uses: actions/upload-artifact@v4
+      - name: Build static site
+        run: |
+          mkdir -p _site
+          cp -r index.html src data .nojekyll _site/
+      - name: Scan public funding notice pages
+        run: python3 scripts/daily_feed.py --output _site/data/daily-feed.json
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload website with refreshed data
+        uses: actions/upload-pages-artifact@v3
         with:
-          name: funding-source-candidates
-          path: research-report.json
-          retention-days: 14
+          path: _site
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: scan
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy refreshed website
+        id: deployment
+        uses: actions/deploy-pages@v4

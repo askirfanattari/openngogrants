@@ -29,3 +29,7 @@ Add only first-party public source URLs. Scripts must respect site terms, robots
 5. Open a pull request with your evidence, changes, tests and limitations.
 
 The original sample dataset remains separate. Report bugs with non-sensitive reproduction details; report security problems privately if possible. By contributing original material, you agree to license it under this project's MIT licence.
+
+## Automated feed contributions
+
+The daily feed auto-publishes public-source leads separately from the manually reviewed dataset. To add a source, edit `data/monitor-sources.json` with its direct public HTTPS notice page, official reference, source coverage region and category. Do not add protected pages or credentials. Test with public HTML fixtures and retain uncertainty labels. Do not copy private data or promote automatically detected links to verified application offers. Never bypass access controls. Do not claim eligibility, grant approval or definitive availability from title/date extraction.
