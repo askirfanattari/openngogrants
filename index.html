@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An open-source directory for exploring NGO funding pathways in India.">
+  <title>Open NGO Grants India</title>
+  <link rel="stylesheet" href="src/styles.css">
+  <script type="module" src="src/app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#results">Skip to results</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↗</span><span>Open NGO Grants <small>India</small></span></a>
+      <a class="repo" href="https://github.com/askirfanattari/openngogrants" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="intro">
+      <div><h1>Find funding pathways<br>for your nonprofit.</h1><p>Explore government, CSR and philanthropic funding themes across India, and find official sources for further research.</p></div>
+      <div class="notice"><strong>Illustrative dataset</strong><p>This initial directory contains examples, not confirmed open grants. No deadline, funding amount or eligibility is verified. Always check the official source before applying.</p></div>
+    </section>
+    <div class="workspace">
+      <aside class="filters" aria-label="Grant filters">
+        <div class="filter-title"><h2>Filters</h2><button type="button" id="reset" class="text-button">Reset all</button></div>
+        <form id="filters">
+          <label for="search">Search</label>
+          <input id="search" type="search" placeholder="e.g. hospital, skills, relief">
+          <label for="sector">Cause area</label><select id="sector"><option value="">All cause areas</option></select>
+          <label for="type">Funding type</label><select id="type"><option value="">All funding types</option></select>
+          <label for="region">State / UT</label><select id="region"><option value="">All regions</option></select>
+          <p class="hint">Regional results also include India-wide examples.</p>
+          <label for="org">Organisation type</label><select id="org"><option value="">All organisation types</option></select>
+          <label class="check"><input type="checkbox" id="saved-only"> Show saved records only</label>
+        </form>
+        <p class="hint">Organisation types are example screening tags, not eligibility determinations.</p>
+      </aside>
+      <section id="results" aria-label="Matching records" tabindex="-1">
+        <div class="results-head">
+          <div><h2>Explore the directory</h2><p id="count" role="status" aria-live="polite">Loading records…</p></div>
+          <div class="sort"><label for="sort">Sort</label><select id="sort"><option value="title">Title A–Z</option><option value="sector">Cause area</option></select></div>
+        </div>
+        <div id="cards" class="cards"></div>
+        <div id="empty" class="empty" hidden><h3>No matching records</h3><p>Try a different keyword or reset the filters.</p><button type="button" id="empty-reset">Clear filters</button></div>
+        <p id="error" class="error" role="alert" hidden></p>
+        <noscript>Enable JavaScript to search this directory.</noscript>
+      </section>
+    </div>
+    <section class="sources" aria-labelledby="source-title">
+      <h2 id="source-title">Official starting points</h2>
+      <p>These portals are research starting points, not confirmation that any example is funded or accepting applications.</p>
+      <div class="source-grid">
+        <a href="https://ngodarpan.gov.in/" target="_blank" rel="noopener noreferrer">NGO Darpan <span>↗</span></a>
+        <a href="https://grants-msje.gov.in/" target="_blank" rel="noopener noreferrer">e-Anudaan <span>↗</span></a>
+        <a href="https://csrxchange.gov.in/" target="_blank" rel="noopener noreferrer">National CSR eXchange <span>↗</span></a>
+        <a href="https://www.msde.gov.in/" target="_blank" rel="noopener noreferrer">Skill Development Ministry <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>Open NGO Grants India · MIT-licensed community project</span><a href="https://github.com/askirfanattari/openngogrants/issues" target="_blank" rel="noopener noreferrer">Suggest a correction or listing ↗</a></footer>
+</body>
+</html>
